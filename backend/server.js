@@ -7,44 +7,49 @@ const app = express();
 
 app.use(express.json());
 
-// File to store orders
+// Serve frontend files
+app.use(express.static(path.join(__dirname, "../public")));
+
 const ordersFile = path.join(__dirname, "orders.json");
 
 // GET API
-app.get("/", (req, res) => {
-    res.send("Canteen Billing Backend is Running");
+app.get("/api", (req, res) => {
+    res.send("Canteen Billing Backend is Running!");
 });
 
 // POST API - Save order
 app.post("/orders", (req, res) => {
-    const order = req.body;
+    try {
+        const order = req.body;
 
-    // Read existing orders
-    const orders = JSON.parse(
-        fs.readFileSync(ordersFile, "utf8")
-    );
+        const orders = JSON.parse(
+            fs.readFileSync(ordersFile, "utf8")
+        );
 
-    // Generate order ID
-    order.orderId = "ORD" + Date.now();
+        order.orderId = "ORD" + Date.now();
+        order.createdAt = new Date().toISOString();
 
-    // Add order date
-    order.createdAt = new Date().toISOString();
+        orders.push(order);
 
-    // Add new order
-    orders.push(order);
+        fs.writeFileSync(
+            ordersFile,
+            JSON.stringify(orders, null, 2)
+        );
 
-    // Save orders into JSON file
-    fs.writeFileSync(
-        ordersFile,
-        JSON.stringify(orders, null, 2)
-    );
+        console.log("Order saved successfully!");
 
-    console.log("Order saved successfully!");
+        res.status(201).json({
+            message: "Order saved successfully!",
+            order: order
+        });
 
-    res.status(201).json({
-        message: "Order saved successfully!",
-        order: order
-    });
+    } catch (error) {
+        console.error(error);
+
+        res.status(500).json({
+            message: "Unable to save order"
+        });
+    }
 });
 
 // Start server
