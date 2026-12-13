@@ -8,7 +8,7 @@
 body {
     font-family: 'Times New Roman', Times, serif;
     background: #f2f5fa;
-    color: #1f1e1e;
+    color: #070707;
 }
 
 .container {
@@ -18,7 +18,7 @@ body {
 }
 
 header {
-    background: #000000;
+    background: #243b67;
     color: white;
     text-align: center;
     padding: 25px;
@@ -36,6 +36,10 @@ header h1 {
     margin-bottom: 20px;
     border-radius: 12px;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+    border-top:#070707 1px solid;
+    border-bottom:#070707 1px solid;
+    border-left:#070707 1px solid;
+    border-right:#070707 1px solid;
 }
 
 .card h2 {
@@ -51,7 +55,7 @@ label {
 
 input {
     padding: 12px;
-    border: 1px solid #ccc;
+    border: 1px solid #000000;
     border-radius: 7px;
     font-size: 15px;
 }
@@ -74,7 +78,7 @@ input {
 }
 
 .food-item p {
-    color: #16834a;
+    color: #06331c;
     font-weight: bold;
 }
 
@@ -94,13 +98,16 @@ button {
     font-weight: bold;
     cursor: pointer;
 }
-
 button:hover {
     background: #36558d;
 }
 
 .bill-section {
-    border-top: 4px solid #243b67;
+    border-top:#070707 1px solid;
+    border-bottom:#070707 1px solid;
+    border-left:#070707 1px solid;
+    border-right:#070707 1px solid;
+    
 }
 
 .empty-message {
