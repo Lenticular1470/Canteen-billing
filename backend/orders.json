@@ -1,0 +1,22 @@
+[
+  {
+    "studentName": "Ravi Kumar",
+    "items": [
+      {
+        "name": "Veg Biryani",
+        "quantity": 2,
+        "price": 120
+      },
+      {
+        "name": "Masala Dosa",
+        "quantity": 1,
+        "price": 60
+      }
+    ],
+    "subtotal": 300,
+    "gst": 15,
+    "total": 315,
+    "orderId": "ORD1797168207128",
+    "createdAt": "2026-12-13T13:23:27.128Z"
+  }
+]

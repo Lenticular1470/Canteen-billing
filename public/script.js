@@ -13,7 +13,7 @@ foodMenu.addEventListener("click", function(event) {
 
 genBillBtn.addEventListener("click", generateBill);
 
-function generateBill() {
+async function generateBill() {
     const studentName = studentNameInput.value;
 
     const biriyaniQty = parseInt(document.getElementById("biryaniQty").value) || 0;
