@@ -1,0 +1,131 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background: #f2f5fa;
+    color: #1f1e1e;
+}
+
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 40px auto;
+}
+
+header {
+    background: #000000;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    margin-bottom: 8px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #243b67;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+#studentName {
+    width: 100%;
+}
+
+.food-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.food-item h3 {
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.food-item p {
+    color: #16834a;
+    font-weight: bold;
+}
+
+.food-item input {
+    width: 85px;
+    text-align: center;
+}
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #243b67;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #36558d;
+}
+
+.bill-section {
+    border-top: 4px solid #243b67;
+}
+
+.empty-message {
+    color: #888;
+    text-align: center;
+    padding: 20px 0;
+}
+footer {
+    text-align: center;
+    color: #ff2727;
+    padding: 15px;
+    font-size: 13px;
+}
+
+@media (max-width: 500px) {
+    .container {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .food-item h3 {
+        font-size: 15px;
+    }
+}

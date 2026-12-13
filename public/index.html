@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HCL Canteen Billing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1 align = "center">Canteen</h1>
+            <p align = "center">Student Food Billing System</p>
+        </header>
+
+        <main>
+
+            <section class="card">
+                <h2>Student Details</h2>
+
+                <label for="studentName">Student Name</label>
+                <input type="text" id="studentName" placeholder="Enter your name"/>
+            </section>
+
+            <section class="card">
+                <h2 align = "center">Food Menu</h2>
+
+                <div class="food-item">
+                    <div>
+                        <h3>Veg Biryani</h3>
+                        <p>₹120</p>
+                    </div>
+                    <input type="number" id="biryaniQty" min="0" value="0" placeholder="Qty"/>
+                </div>
+
+                <div class="food-item">
+                    <div>
+                        <h3>Masala Dosa</h3>
+                        <p>₹60</p>
+                    </div>
+                    <input type="number" id="dosaQty" min="0" value="0" placeholder="Qty"/>
+                </div>
+
+                <div class="food-item">
+                    <div>
+                        <h3>Tea</h3>
+                        <p>₹15</p>
+                    </div>
+                    <input type="number" id="teaQty" min="0" value="0" placeholder="Qty"/>
+                </div>
+
+                <button id="generateBill">Generate Bill</button>
+            </section>
+
+            <section class="card bill-section">
+                <h2 align = "center">Generated Bill</h2>
+
+                <div id="billOutput">
+                    <p class="empty-message">
+                        Your bill will appear here.
+                    </p>
+                </div>
+            </section>
+
+        </main>
+
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
